@@ -11,7 +11,7 @@ bundle exec rspec         # tests (spec/, webmock + vcr)
 bundle exec rubocop -a    # lint/autofix; RuboCop is pinned to 1.50, TargetRubyVersion 2.6, LineLength 100, double quotes
 ```
 
-There is no CI and no git hook. The Claude PostToolUse hook runs `rubocop -a` on the edited file and exits 2 on remaining offences.
+CI (`.github/workflows/ci.yml`) runs `bundle exec rake` on every pull request and on push to `main`. There is no git hook. The Claude PostToolUse hook runs `rubocop -a` on the edited file and exits 2 on remaining offences.
 
 ## Conventions
 
